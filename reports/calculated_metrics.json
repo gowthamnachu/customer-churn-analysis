@@ -1,0 +1,18 @@
+{
+  "source": "IBM Telco Customer Churn dataset via Kaggle/IBM",
+  "raw_rows": 7043,
+  "raw_columns": 21,
+  "cleaned_rows": 7043,
+  "cleaned_columns": 27,
+  "blank_total_charges_before_cleaning": 11,
+  "duplicate_customer_ids": 0,
+  "missing_values_after_cleaning": 0,
+  "churned_customers": 1869,
+  "retained_customers": 5174,
+  "churn_rate": 0.2653698707936959,
+  "average_monthly_charges": 64.76169246059918,
+  "average_tenure": 32.37114865824223,
+  "monthly_revenue_exposure": 139130.84999999998,
+  "average_churned_monthly_charges": 74.44133226324237,
+  "average_retained_monthly_charges": 61.26512369540008
+}
